@@ -386,30 +386,20 @@ Earlier fastp demonstration results are retained as
 historical outputs. The final Evaluation 2 workflow
 uses FastQC, Trimmomatic and MultiQC.
 
+11. VERIFIED SOFTWARE VERSIONS
+------------------------------------------------------------
+
+FastQC: 0.13.0
+Trimmomatic: 0.41
+MultiQC: 1.35
+Python: 3.14.7
+GNU Bash: 5.3.9(1)-release
+Git: 2.53.0
+
+The Conda version checks also emitted plugin compatibility
+warnings. The workflow completed successfully in the recorded
+validation runs; original diagnostic logs remain on Loki.
+
 ============================================================
 END OF DOCUMENTATION
 ============================================================
-
-11. VERIFIED SOFTWARE VERSIONS
-------------------------------------------------------------
-=== fastqc ===
-FastQC v0.13.0
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-=== trimmomatic ===
-0.41
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-=== multiqc ===
-multiqc, version 1.35
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/home/fc68097/miniconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
-Python 3.14.7
-GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu)
-git version 2.53.0
